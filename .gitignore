@@ -91,3 +91,7 @@ package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
+# ==================
+# Local scratch files
+# ==================
+/doNotUplaod/
